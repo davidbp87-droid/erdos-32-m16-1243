@@ -1,0 +1,8 @@
+shifts [0, 1, 2, 3, 4, 5, 58, 72, 74, 76, 77, 78, 109, 131, 217, 219]
+uncovered in [2,1243]: []
+1244 covered: False
+negative control: removing any one shift breaks coverage: OK
+PASS
+missing in [2,1243]: []
+negative control (219->220) fails as required: OK
+PASS2
