@@ -1,0 +1,1 @@
+{"problem": 32, "quantity": "M(16) = max N such that 16 non-negative shifts A have every n in [2,N] equal to prime + a for some a in A", "claim": "M(16) >= 1243", "shifts": [0, 1, 2, 3, 4, 5, 58, 72, 74, 76, 77, 78, 109, 131, 217, 219], "covers": [2, 1243], "first_uncovered_by_this_set": 1244}
