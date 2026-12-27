@@ -1,8 +1,20 @@
+$ python3 verify.py
 shifts [0, 1, 2, 3, 4, 5, 58, 72, 74, 76, 77, 78, 109, 131, 217, 219]
 uncovered in [2,1243]: []
 1244 covered: False
 negative control: removing any one shift breaks coverage: OK
 PASS
+$ python3 verify2.py
 missing in [2,1243]: []
 negative control (219->220) fails as required: OK
 PASS2
+$ python3 verify15_independent.py
+xjtd39 15 shifts: [0, 1, 2, 8, 9, 10, 16, 17, 63, 79, 174, 175, 333, 341, 532]
+uncovered in [2,958]: []
+959 covered by this set: False
+negative control: dropping any one of the 15 shifts fails <= 958: OK
+negative control: mutated witness (532 -> 533) fails <= 958: OK
+planted-claim control: coverage to 959 is false for this set: OK
+PASS15: witness side verified, M(15) >= 958.
+NOT proved here: optimality M(15) = 958 (no 15-set covers [2,959]);
+that remains xjtd39's solver result, run but not rewritten by EPAD.
